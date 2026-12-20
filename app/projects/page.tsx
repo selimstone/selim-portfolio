@@ -1,0 +1,233 @@
+
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+import SiteHeader from "../components/SiteHeader";
+
+const projects = [
+  {
+    number: "01",
+    name: "JARVIS",
+    category: "Artificial Intelligence",
+    description:
+      "Yapay zekâ destekli kişisel asistan. Sesli iletişim, akıllı komutlar ve masaüstü otomasyonu özellikleriyle geliştirildi.",
+    year: "2026",
+    status: "In Development",
+    technologies: ["Python", "Artificial Intelligence", "Automation"],
+    filters: ["AI", "Open Source"],
+    link: "https://github.com/selimstone/JARVIS",
+    symbol: "J",
+    visual: "jarvis",
+  },
+  {
+    number: "02",
+    name: "Aktaş İnşaat",
+    category: "Web Development",
+    description:
+      "İnşaat ve yapı malzemeleri işletmesi için geliştirilen modern web sitesi. Ürün yönetimi, kategori sistemi ve yönetim paneliyle gerçek bir işletme çözümü.",
+    year: "2026",
+    status: "Live",
+    technologies: ["Next.js", "TypeScript", "Supabase"],
+    filters: ["Web"],
+    link: "https://www.aktasyapi.net.tr",
+    symbol: "A",
+    visual: "aktas",
+  },
+  {
+    number: "03",
+    name: "Spotify Now Playing SVG",
+    category: "Open Source / Web Development",
+    description:
+      "Spotify'da dinlenen şarkıyı gerçek zamanlı gösteren, farklı tasarım ve tema seçeneklerine sahip dinamik SVG kart sistemi.",
+    year: "2026",
+    status: "Maintained",
+    technologies: ["TypeScript", "Preact", "Spotify API", "Vercel"],
+    filters: ["Web", "Open Source"],
+    link: "https://github.com/selimstone/spotify-now-playing-svg",
+    symbol: "♫",
+    visual: "spotify",
+  },
+];
+
+const filters = ["All", "Web", "AI", "Open Source"];
+
+export default function ProjectsPage() {
+  const [activeFilter, setActiveFilter] = useState("All");
+
+  const visibleProjects =
+    activeFilter === "All"
+      ? projects
+      : projects.filter((project) =>
+          project.filters.includes(activeFilter)
+        );
+
+  return (
+    <main className="portfolio projects-redesign">
+      <div className="background-grid" />
+      <div className="background-glow" />
+
+      <SiteHeader />
+
+      <section className="projects-hero-v3">
+        <div className="projects-hero-topline">
+          <span>PORTFOLIO / 2026</span>
+        </div>
+
+        <div className="projects-hero-main">
+          <div>
+            <p className="projects-eyebrow-v3">
+              A COLLECTION OF MY WORK
+            </p>
+
+            <h1>
+              Things I've
+              <br />
+              <span>built.</span>
+            </h1>
+          </div>
+
+          <div className="projects-hero-description">
+            <p>
+              Fikirleri çalışan dijital ürünlere dönüştürüyorum.
+              İşte üzerinde çalıştığım, geliştirdiğim ve hayata
+              geçirdiğim projeler.
+            </p>
+
+            <div className="projects-hero-stats">
+              <div>
+                <strong>03</strong>
+                <span>PROJECTS</span>
+              </div>
+              <div>
+                <strong>2026</strong>
+                <span>ACTIVE YEAR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <section className="projects-showcase-v3">
+        <div className="projects-section-top">
+          <div>
+            <span className="projects-section-label">
+              01 — THE COLLECTION
+            </span>
+            <h2>Selected projects<span>.</span></h2>
+          </div>
+
+          <span className="projects-result-count">
+            {String(visibleProjects.length).padStart(2, "0")} RESULTS
+          </span>
+        </div>
+
+        <div className="projects-filter-v3">
+          {filters.map((filter) => (
+            <button
+              key={filter}
+              type="button"
+              onClick={() => setActiveFilter(filter)}
+              className={activeFilter === filter ? "active" : ""}
+            >
+              {filter}
+              {activeFilter === filter && <i />}
+            </button>
+          ))}
+        </div>
+
+        <div className="projects-grid-v3">
+          {visibleProjects.map((project) => (
+            <article
+              key={project.number}
+              className={`project-card-v3 ${project.visual}`}
+            >
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-visual-v3"
+                aria-label={`${project.name} projesini aç`}
+              >
+                <div className="project-visual-top">
+                  <span>PROJECT / {project.number}</span>
+                  <span>↗</span>
+                </div>
+
+                <div className={`project-artwork ${project.visual}`}>
+                  <span>{project.symbol}</span>
+                </div>
+
+                <div className="project-visual-bottom">
+                  <span>{project.category}</span>
+                  <span>{project.year}</span>
+                </div>
+              </a>
+
+              <div className="project-details-v3">
+                <div className="project-title-row">
+                  <div>
+                    <span className="project-number-v3">
+                      {project.number} / 03
+                    </span>
+                    <h3>{project.name}</h3>
+                  </div>
+
+                  <span
+                    className={`project-status-v3 ${
+                      project.status === "Live"
+                        ? "live"
+                        : project.status === "Maintained"
+                        ? "maintained"
+                        : "development"
+                    }`}
+                  >
+                    <i />
+                    {project.status}
+                  </span>
+                </div>
+
+                <p>{project.description}</p>
+
+                <div className="project-technologies-v3">
+                  {project.technologies.map((technology) => (
+                    <span key={technology}>{technology}</span>
+                  ))}
+                </div>
+
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-open-link"
+                >
+                  EXPLORE PROJECT <span>↗</span>
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+
+      <footer className="footer-v3">
+        <Link href="/" className="footer-logo-v3">
+          SELIM<span>.</span>
+        </Link>
+
+        <span>© 2026 ALL RIGHTS RESERVED</span>
+        <div>
+          <a
+            href="https://github.com/selimstone"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GITHUB
+          </a>
+        </div>
+
+      </footer>
+    </main>
+  );
+}
