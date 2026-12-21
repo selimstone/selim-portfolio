@@ -5,6 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
 
+
 const projects = [
   {
     number: "01",
@@ -36,33 +37,54 @@ const projects = [
   },
   {
     number: "03",
+    name: "RepoLens",
+    category: "Code Intelligence / Web Development",
+    description:
+      "GitHub depolarını analiz eden kod zekâsı platformu. Mimari ve bağımlılık görselleştirme, kod kalitesi analizi ve JavaScript, TypeScript, Python, Java ve Go desteği sunar.",
+    year: "2026",
+    status: "In Development",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tree-sitter",
+      "Supabase",
+    ],
+    filters: ["Web", "Open Source"],
+    link: "https://repolenstwo.vercel.app",
+    symbol: "R",
+    visual: "repolens",
+  },
+  {
+    number: "04",
     name: "Spotify Now Playing SVG",
     category: "Open Source / Web Development",
     description:
       "Spotify'da dinlenen şarkıyı gerçek zamanlı gösteren, farklı tasarım ve tema seçeneklerine sahip dinamik SVG kart sistemi.",
     year: "2026",
-    status: "Maintained",
+    status: "Live",
     technologies: ["TypeScript", "Preact", "Spotify API", "Vercel"],
     filters: ["Web", "Open Source"],
     link: "https://github.com/selimstone/spotify-now-playing-svg",
     symbol: "♫",
     visual: "spotify",
   },
-    {
-    number: "04",
+  {
+    number: "05",
     name: "Discord Profile",
     category: "Web Development",
     description:
       "Lanyard API ile gerçek zamanlı Discord profilini, çevrimiçi durumunu, oyun aktivitelerini ve Spotify dinleme bilgilerini gösteren kişisel profil kartı.",
     year: "2026",
-    status: "Live",
+    status: "In Development",
     technologies: ["Next.js", "TypeScript", "React", "Lanyard API"],
-    filters: ["Web"],
+    filters: ["Web", "Open Source"],
     link: "https://discord-profile-tau.vercel.app/",
     symbol: "D",
     visual: "discord",
   },
 ];
+
 
 const filters = ["All", "Web", "AI", "Open Source"];
 
