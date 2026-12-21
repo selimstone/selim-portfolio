@@ -1,36 +1,37 @@
+
 # Selim Aktaş — Personal Portfolio
 
-A personal portfolio website showcasing my projects, development journey, and technical interests.
+A personal portfolio website showcasing my projects, development journey and technical interests.
 
-## About
+## 🌐 Live Website
 
-I'm Selim, a developer interested in building digital experiences, web applications, and practical solutions.
+https://selimstone.vercel.app/
 
-My focus is on continuous learning, creating useful projects, and exploring new technologies.
+## 🚀 Projects
 
-## Tech Stack
+### 1. JARVIS
+An AI-powered personal assistant featuring voice interaction, intelligent commands and desktop automation.
+
+### 2. Aktaş İnşaat
+A modern business website with product management, category systems and an administration dashboard.
+
+### 3. Spotify Now Playing SVG
+A dynamic SVG card system displaying currently playing Spotify tracks.
+
+### 4. Discord Profile
+A real-time Discord profile website featuring presence, gaming activities and Spotify listening status.
+
+## 🛠️ Technologies
 
 - Next.js
 - React
 - TypeScript
-- CSS
-- Spotify Web API
+- Tailwind CSS
+- Supabase
+- REST APIs
+- Vercel
 
-## Features
-
-- Responsive portfolio design
-- Home, Projects, and About pages
-- Light and dark themes
-- Live Spotify Now Playing integration
-- Selectable and copyable Spotify track information
-
-## Spotify Integration
-
-The portfolio retrieves live playback information from my Spotify Now Playing API.
-
-Artist and track information is displayed as real HTML text rather than an SVG image and refreshes automatically every 30 seconds.
-
-## Getting Started
+## ⚙️ Getting Started
 
 Install dependencies:
 
@@ -38,7 +39,7 @@ Install dependencies:
 npm install
 ```
 
-Start the development server:
+Run the development server:
 
 ```bash
 npm run dev
@@ -46,8 +47,12 @@ npm run dev
 
 Open http://localhost:3000 in your browser.
 
-## Author
+## 📦 Build
 
-Selim Aktaş
+```bash
+npm run build
+```
 
-[GitHub](https://github.com/selimstone)
+---
+
+Developed by **Selim**.

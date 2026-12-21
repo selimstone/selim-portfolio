@@ -9,14 +9,46 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-const geistMono = Geist({
+const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Selim | Personal Portfolio",
-  description: "Selim Aktaş kişisel portfolyo sitesi.",
+metadataBase: new URL("https://selimstone.vercel.app"),
+
+  title: {
+    default: "Selim | Developer & Personal Portfolio",
+    template: "%s | Selim",
+  },
+
+  description:
+    "Selim'in kişisel portfolyosu. Web geliştirme, yazılım projeleri ve teknoloji çalışmalarını keşfedin.",
+
+  applicationName: "Selim Portfolio",
+
+  authors: [{ name: "Selim" }],
+
+  openGraph: {
+    title: "Selim | Developer & Personal Portfolio",
+    description:
+      "Web geliştirme, yazılım projeleri ve teknoloji çalışmalarım.",
+    siteName: "Selim Portfolio",
+    type: "website",
+    locale: "tr_TR",
+  },
+
+  twitter: {
+    card: "summary",
+    title: "Selim | Developer & Personal Portfolio",
+    description:
+      "Web geliştirme, yazılım projeleri ve teknoloji çalışmalarım.",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
