@@ -48,6 +48,20 @@ const projects = [
     symbol: "♫",
     visual: "spotify",
   },
+    {
+    number: "04",
+    name: "Discord Profile",
+    category: "Web Development",
+    description:
+      "Lanyard API ile gerçek zamanlı Discord profilini, çevrimiçi durumunu, oyun aktivitelerini ve Spotify dinleme bilgilerini gösteren kişisel profil kartı.",
+    year: "2026",
+    status: "Live",
+    technologies: ["Next.js", "TypeScript", "React", "Lanyard API"],
+    filters: ["Web"],
+    link: "https://discord-profile-tau.vercel.app/",
+    symbol: "D",
+    visual: "discord",
+  },
 ];
 
 const filters = ["All", "Web", "AI", "Open Source"];
@@ -96,7 +110,7 @@ export default function ProjectsPage() {
 
             <div className="projects-hero-stats">
               <div>
-                <strong>03</strong>
+                <strong>{String(projects.length).padStart(2, "0")}</strong>
                 <span>PROJECTS</span>
               </div>
               <div>
@@ -169,7 +183,7 @@ export default function ProjectsPage() {
                 <div className="project-title-row">
                   <div>
                     <span className="project-number-v3">
-                      {project.number} / 03
+                      {project.number} / {String(projects.length).padStart(2, "0")}
                     </span>
                     <h3>{project.name}</h3>
                   </div>
