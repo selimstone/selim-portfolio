@@ -5,7 +5,6 @@ import { useState } from "react";
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
 
-
 const projects = [
   {
     number: "01",
@@ -40,9 +39,9 @@ const projects = [
     name: "RepoLens",
     category: "Code Intelligence / Web Development",
     description:
-      "GitHub depolarını analiz eden kod zekâsı platformu. Mimari ve bağımlılık görselleştirme, kod kalitesi analizi ve JavaScript, TypeScript, Python, Java ve Go desteği sunar.",
+      "A GitHub repository intelligence platform that analyzes codebases and visualizes software architecture, dependencies, and code quality. Supports JavaScript, TypeScript, Python, Java, and Go.",
     year: "2026",
-    status: "In Development",
+    status: "Live",
     technologies: [
       "Next.js",
       "TypeScript",
@@ -52,6 +51,7 @@ const projects = [
     ],
     filters: ["Web", "Open Source"],
     link: "https://repolenstwo.vercel.app",
+    githubLink: "https://github.com/selimstone/repolens",
     symbol: "R",
     visual: "repolens",
   },
@@ -84,7 +84,6 @@ const projects = [
     visual: "discord",
   },
 ];
-
 
 const filters = ["All", "Web", "AI", "Open Source"];
 
@@ -142,7 +141,6 @@ export default function ProjectsPage() {
             </div>
           </div>
         </div>
-
       </section>
 
       <section className="projects-showcase-v3">
@@ -151,7 +149,9 @@ export default function ProjectsPage() {
             <span className="projects-section-label">
               01 — THE COLLECTION
             </span>
-            <h2>Selected projects<span>.</span></h2>
+            <h2>
+              Selected projects<span>.</span>
+            </h2>
           </div>
 
           <span className="projects-result-count">
@@ -232,20 +232,33 @@ export default function ProjectsPage() {
                   ))}
                 </div>
 
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project-open-link"
-                >
-                  EXPLORE PROJECT <span>↗</span>
-                </a>
+                <div className="flex flex-wrap items-center gap-4">
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-open-link"
+                  >
+                    {project.name === "RepoLens" ? "LIVE DEMO" : "EXPLORE PROJECT"}
+                    <span>↗</span>
+                  </a>
+
+                  {"githubLink" in project && project.githubLink && (
+                    <a
+                      href={project.githubLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="project-open-link"
+                    >
+                      GITHUB <span>↗</span>
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}
         </div>
       </section>
-
 
       <footer className="footer-v3">
         <Link href="/" className="footer-logo-v3">
@@ -253,6 +266,7 @@ export default function ProjectsPage() {
         </Link>
 
         <span>© 2026 ALL RIGHTS RESERVED</span>
+
         <div>
           <a
             href="https://github.com/selimstone"
@@ -262,7 +276,6 @@ export default function ProjectsPage() {
             GITHUB
           </a>
         </div>
-
       </footer>
     </main>
   );
