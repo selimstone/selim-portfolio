@@ -55,20 +55,21 @@ const projects = [
     symbol: "R",
     visual: "repolens",
   },
-  {
-    number: "04",
-    name: "Spotify Now Playing SVG",
-    category: "Open Source / Web Development",
-    description:
-      "Spotify'da dinlenen şarkıyı gerçek zamanlı gösteren, farklı tasarım ve tema seçeneklerine sahip dinamik SVG kart sistemi.",
-    year: "2026",
-    status: "Live",
-    technologies: ["TypeScript", "Preact", "Spotify API", "Vercel"],
-    filters: ["Web", "Open Source"],
-    link: "https://github.com/selimstone/spotify-now-playing-svg",
-    symbol: "♫",
-    visual: "spotify",
-  },
+{
+  number: "04",
+  name: "Spotify Now Playing SVG",
+  category: "Open Source / Web Development",
+  description:
+    "Spotify'da dinlenen şarkıyı gerçek zamanlı gösteren, farklı tasarım ve tema seçeneklerine sahip dinamik SVG kart sistemi.",
+  year: "2026",
+  status: "Live",
+  technologies: ["TypeScript", "Preact", "Spotify API", "Vercel"],
+  filters: ["Web", "Open Source"],
+  link: "https://spotify-now-playing-svg-phi.vercel.app/api?style=wave&theme=dark",
+  githubLink: "https://github.com/selimstone/spotify-now-playing-svg",
+  symbol: "♫",
+  visual: "spotify",
+},
   {
     number: "05",
     name: "Discord Profile",
@@ -80,6 +81,7 @@ const projects = [
     technologies: ["Next.js", "TypeScript", "React", "Lanyard API"],
     filters: ["Web", "Open Source"],
     link: "https://discord-profile-tau.vercel.app/",
+    githubLink: "https://github.com/selimstone/discord-profile",
     symbol: "D",
     visual: "discord",
   },
@@ -239,7 +241,9 @@ export default function ProjectsPage() {
                     rel="noopener noreferrer"
                     className="project-open-link"
                   >
-                    {project.name === "RepoLens" ? "LIVE DEMO" : "EXPLORE PROJECT"}
+                    {"githubLink" in project && project.githubLink
+  ? "LIVE DEMO"
+  : "EXPLORE PROJECT"}
                     <span>↗</span>
                   </a>
 
