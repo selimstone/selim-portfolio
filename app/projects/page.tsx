@@ -65,7 +65,7 @@ const projects = [
   status: "Live",
   technologies: ["TypeScript", "Preact", "Spotify API", "Vercel"],
   filters: ["Web", "Open Source"],
-  link: "https://spotify-now-playing-svg-phi.vercel.app/api?style=wave&theme=dark&demo=true",
+  link: "https://spotify-now-playing-svg-phi.vercel.app/api?style=player&theme=dark&demo=true",
   githubLink: "https://github.com/selimstone/spotify-now-playing-svg",
   symbol: "♫",
   visual: "spotify",
