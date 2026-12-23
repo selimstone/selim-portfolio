@@ -34,6 +34,16 @@ const projects = [
     categories: ["Web", "Open Source"],
     href: "https://github.com/selimstone/spotify-now-playing-svg",
   },
+  {
+    name: "MeshSync",
+    description:
+      "A Rust-based peer-to-peer synchronization engine with authenticated QUIC transport, LAN discovery and SQLite-backed operation storage.",
+    stack: ["Rust", "QUIC", "SQLite", "CRDT"],
+    year: "2026",
+    status: "Maintained",
+    categories: ["Open Source"],
+    href: "https://github.com/selimstone/meshsync",
+  },
 ];
 
 const filters = ["All", "Web", "AI", "Open Source"];
@@ -61,7 +71,7 @@ export default function ProjectsContent() {
           </h1>
 
           <p>
-            Things I've built, collaborated on or continue to work on.
+            Things I&apos;ve built, collaborated on or continue to work on.
           </p>
         </div>
 

@@ -1,41 +1,65 @@
-
 "use client";
 
-import { createContext, useContext, useEffect, useState } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useSyncExternalStore,
+} from "react";
 
 type Theme = "light" | "dark";
+
+const STORAGE_KEY = "portfolio-theme";
+const THEME_EVENT = "portfolio-theme-change";
 
 const ThemeContext = createContext<{
   theme: Theme;
   toggleTheme: () => void;
 } | null>(null);
 
-export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setTheme] = useState<Theme>("light");
-  const [ready, setReady] = useState(false);
+function subscribe(callback: () => void) {
+  window.addEventListener("storage", callback);
+  window.addEventListener(THEME_EVENT, callback);
+
+  return () => {
+    window.removeEventListener("storage", callback);
+    window.removeEventListener(THEME_EVENT, callback);
+  };
+}
+
+function getSnapshot(): Theme {
+  return localStorage.getItem(STORAGE_KEY) === "dark" ? "dark" : "light";
+}
+
+function getServerSnapshot(): Theme {
+  return "light";
+}
+
+export function ThemeProvider({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const theme = useSyncExternalStore(
+    subscribe,
+    getSnapshot,
+    getServerSnapshot
+  );
 
   useEffect(() => {
-    const saved = localStorage.getItem("portfolio-theme");
-    const initial = saved === "dark" ? "dark" : "light";
-
-    setTheme(initial);
-    document.documentElement.dataset.theme = initial;
-    setReady(true);
-  }, []);
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
 
   function toggleTheme() {
     const next = theme === "light" ? "dark" : "light";
 
-    setTheme(next);
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem("portfolio-theme", next);
+    localStorage.setItem(STORAGE_KEY, next);
+    window.dispatchEvent(new Event(THEME_EVENT));
   }
 
   return (
     <ThemeContext.Provider value={{ theme, toggleTheme }}>
-      <div className={ready ? "theme-ready" : "theme-loading"}>
-        {children}
-      </div>
+      <div className="theme-ready">{children}</div>
     </ThemeContext.Provider>
   );
 }

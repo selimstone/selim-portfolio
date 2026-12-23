@@ -1515,3 +1515,18 @@ html[data-theme="light"] .project-visual-v3 {
     display: none;
   }
 }
+
+/* ========================================
+   MESHSYNC PROJECT ARTWORK
+======================================== */
+
+.project-artwork.meshsync {
+  --art-color: #a3e635;
+  --art-glow: rgba(163, 230, 53, 0.32);
+  --art-bg: #172018;
+}
+
+.project-artwork.meshsync > span {
+  font-size: 155px;
+  letter-spacing: -10px;
+}

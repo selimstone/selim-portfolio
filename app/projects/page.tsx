@@ -85,6 +85,27 @@ const projects = [
     symbol: "D",
     visual: "discord",
   },
+  {
+    number: "06",
+    name: "MeshSync",
+    category: "Distributed Systems / Open Source",
+    description:
+      "A Rust-based peer-to-peer synchronization engine built around authenticated QUIC connections, LAN peer discovery and SQLite-backed operation logs. Designed for reliable synchronization between devices.",
+    year: "2026",
+    status: "Maintained",
+    technologies: [
+      "Rust",
+      "QUIC",
+      "Tokio",
+      "SQLite",
+      "CRDT",
+      "mDNS",
+    ],
+    filters: ["Open Source"],
+    link: "https://github.com/selimstone/meshsync",
+    symbol: "M",
+    visual: "meshsync",
+  },
 ];
 
 const filters = ["All", "Web", "AI", "Open Source"];
@@ -118,7 +139,7 @@ export default function ProjectsPage() {
             </p>
 
             <h1>
-              Things I've
+              Things I&apos;ve
               <br />
               <span>built.</span>
             </h1>
