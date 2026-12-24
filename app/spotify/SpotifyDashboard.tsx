@@ -68,6 +68,17 @@ export default function SpotifyPage() {
 
   useEffect(() => { void load(); }, [load]);
 
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("error");
+    if (code === "setup") setError("Spotify bağlantısı için Vercel ortam değişkenleri henüz tamamlanmadı.");
+    else if (code === "oauth") setError("Spotify yetkilendirmesi tamamlanamadı. Lütfen yeniden deneyin.");
+    else if (code === "token") setError("Spotify token alınamadı. Uygulama ayarlarını kontrol edin.");
+    if (params.has("connected") || params.has("disconnected") || code) {
+      window.history.replaceState({}, "", window.location.pathname);
+    }
+  }, []);
+
   const openPlaylist = async (playlist: Playlist) => {
     setSelected(playlist);
     setTracks([]);
