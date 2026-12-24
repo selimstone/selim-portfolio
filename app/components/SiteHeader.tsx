@@ -12,8 +12,8 @@ export default function SiteHeader() {
 
   const links = [
     { href: "/", label: "Home", number: "01" },
-    { href: "/projects", label: "Projects", number: "02" },
-    { href: "/about", label: "About", number: "03" },
+    { href: "/about", label: "About", number: "02" },
+    { href: "/projects", label: "Projects", number: "03" },
     { href: "/spotify", label: "Spotify", number: "04" },
   ];
 
