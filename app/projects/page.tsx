@@ -8,6 +8,28 @@ import SiteHeader from "../components/SiteHeader";
 const projects = [
   {
     number: "01",
+    name: "DeployPilot",
+    category: "Infrastructure / DevOps",
+    description:
+      "A self-hosted deployment control plane connecting a React dashboard, Go API, PostgreSQL and lightweight Go Agents to build, run and health-check Docker deployments on machines you control.",
+    year: "2026",
+    status: "Live",
+    technologies: [
+      "Go",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Docker",
+      "GitHub App",
+    ],
+    filters: ["Open Source"],
+    link: "https://deploypilot-dashboard.vercel.app/",
+    githubLink: "https://github.com/selimstone/deploypilot",
+    symbol: "DP",
+    visual: "deploypilot",
+  },
+  {
+    number: "02",
     name: "JARVIS",
     category: "Artificial Intelligence",
     description:
@@ -21,7 +43,7 @@ const projects = [
     visual: "jarvis",
   },
   {
-    number: "02",
+    number: "03",
     name: "Aktaş İnşaat",
     category: "Web Development",
     description:
@@ -35,7 +57,7 @@ const projects = [
     visual: "aktas",
   },
   {
-    number: "03",
+    number: "04",
     name: "RepoLens",
     category: "Code Intelligence / Web Development",
     description:
@@ -56,7 +78,7 @@ const projects = [
     visual: "repolens",
   },
 {
-  number: "04",
+  number: "05",
   name: "Spotify Now Playing SVG",
   category: "Open Source / Web Development",
   description:
@@ -71,7 +93,7 @@ const projects = [
   visual: "spotify",
 },
   {
-    number: "05",
+    number: "06",
     name: "Discord Profile",
     category: "Web Development",
     description:
@@ -86,7 +108,7 @@ const projects = [
     visual: "discord",
   },
   {
-    number: "06",
+    number: "07",
     name: "MeshSync",
     category: "Distributed Systems / Open Source",
     description:
