@@ -14,6 +14,7 @@ export default function SiteHeader() {
     { href: "/", label: "Home", number: "01" },
     { href: "/projects", label: "Projects", number: "02" },
     { href: "/about", label: "About", number: "03" },
+    { href: "/spotify", label: "Spotify", number: "04" },
   ];
 
   return (
@@ -27,7 +28,7 @@ export default function SiteHeader() {
           <Link
             key={link.href}
             href={link.href}
-            className={pathname === link.href ? "active" : ""}
+            className={(link.href === "/spotify" ? pathname.startsWith("/spotify") : pathname === link.href) ? "active" : ""}
           >
             <span>{link.number}</span>
             {link.label}
@@ -59,7 +60,7 @@ export default function SiteHeader() {
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className={pathname === link.href ? "active" : ""}
+              className={(link.href === "/spotify" ? pathname.startsWith("/spotify") : pathname === link.href) ? "active" : ""}
             >
               <span>{link.number}</span>
               {link.label}
