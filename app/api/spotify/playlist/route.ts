@@ -1,8 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getValidSpotifySession, spotifyFetch } from "@/app/lib/spotify";
 
-export const runtime = "nodejs";
-
 type PlaylistItems = {
   items: {
     added_at: string | null;
