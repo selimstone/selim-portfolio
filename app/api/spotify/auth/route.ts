@@ -2,8 +2,6 @@ import { createHash, randomBytes } from "node:crypto";
 import { NextResponse } from "next/server";
 import { createCodeChallenge } from "@/app/lib/spotify";
 
-export const runtime = "nodejs";
-
 export async function GET() {
   const clientId = process.env.SPOTIFY_CLIENT_ID;
   if (!clientId || !process.env.SPOTIFY_SESSION_SECRET) {
