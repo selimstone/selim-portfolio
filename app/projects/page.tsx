@@ -23,7 +23,7 @@ const projects = [
       "GitHub App",
     ],
     filters: ["Open Source"],
-    link: "https://deploypilot-dashboard.vercel.app/",
+    link: "https://deploypilot-dashboard-selimstones-projects.vercel.app/",
     githubLink: "https://github.com/selimstone/deploypilot",
     symbol: "DP",
     visual: "deploypilot",
