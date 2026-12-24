@@ -2,10 +2,10 @@ import { createHash, randomBytes } from "node:crypto";
 import { NextResponse } from "next/server";
 import { createCodeChallenge } from "@/app/lib/spotify";
 
-export async function GET() {
+export async function GET(request: Request) {
   const clientId = process.env.SPOTIFY_CLIENT_ID;
   if (!clientId || !process.env.SPOTIFY_SESSION_SECRET) {
-    return NextResponse.redirect(new URL("/spotify?error=setup", "https://selimstone.vercel.app"));
+    return NextResponse.redirect(new URL("/spotify?error=setup", request.url));
   }
 
   const state = randomBytes(24).toString("hex");
