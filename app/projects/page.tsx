@@ -4,7 +4,6 @@
 import { useState } from "react";
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
-
 const projects = [
   {
     number: "01",

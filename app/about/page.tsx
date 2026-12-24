@@ -1,7 +1,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
-
 const interests = [
   {
     number: "01",
