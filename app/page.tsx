@@ -1,7 +1,6 @@
 
 import Link from "next/link";
 import SiteHeader from "./components/SiteHeader";
-import NowPlayingText from "./components/NowPlayingText";
 
 export default function Home() {
   return (
@@ -10,7 +9,10 @@ export default function Home() {
 
       <section className="home-hero-v4">
         <div className="home-main-v4">
-<NowPlayingText />
+<div className="home-kicker-v4">
+            <span className="home-kicker-line-v4" />
+            <span>PERSONAL PORTFOLIO</span>
+          </div>
 
           <h1>
             Turning ideas
