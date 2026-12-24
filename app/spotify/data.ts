@@ -25,7 +25,9 @@ export const spotifyProfile = {
 
 export const spotifyPlaylists: SpotifyCollectionItem[] = playlistIds.map((id) => ({
   id,
-  url: `https://open.spotify.com/playlist/${id}`,
+  url: id === "488KbbD1DGZINI1KadMyie"
+    ? `https://open.spotify.com/playlist/${id}?pt=c2b87ac9799d02b45c6cfcc3afe9e211`
+    : `https://open.spotify.com/playlist/${id}`,
   embedUrl: id === "488KbbD1DGZINI1KadMyie"
     ? `https://open.spotify.com/embed/playlist/${id}?pt=c2b87ac9799d02b45c6cfcc3afe9e211&utm_source=generator&theme=0`
     : `https://open.spotify.com/embed/playlist/${id}?utm_source=generator&theme=0`,
