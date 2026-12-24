@@ -1530,3 +1530,19 @@ html[data-theme="light"] .project-visual-v3 {
   font-size: 155px;
   letter-spacing: -10px;
 }
+
+/* ========================================
+   DEPLOYPILOT PROJECT ARTWORK
+======================================== */
+
+.project-artwork.deploypilot {
+  --art-color: #9bb2ff;
+  --art-glow: rgba(117, 149, 245, 0.38);
+  --art-bg: #111a2b;
+}
+
+.project-artwork.deploypilot > span {
+  font-size: 125px;
+  letter-spacing: -9px;
+}
+
