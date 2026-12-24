@@ -1,8 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { saveSpotifySession, spotifyRedirectUri } from "@/app/lib/spotify";
 
-export const runtime = "nodejs";
-
 export async function GET(request: NextRequest) {
   const base = request.nextUrl.origin;
   const code = request.nextUrl.searchParams.get("code");
