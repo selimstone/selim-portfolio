@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 import { getValidSpotifySession, spotifyFetch } from "@/app/lib/spotify";
 
-export const runtime = "nodejs";
-
 type SpotifyProfile = {
   id: string;
   display_name: string | null;
