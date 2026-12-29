@@ -1,13 +1,6 @@
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
 
-const spotifyProfile = {
-  name: "selimstone",
-  id: "selim1337",
-  image:
-    "https://i.scdn.co/image/ab67757000004cf8da01a49d5292050b3bee6f35",
-};
-
 const playlists = [
   {
     id: "76lL9ToyC1NhJM7RJs7kkx",
