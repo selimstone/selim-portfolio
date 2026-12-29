@@ -32,7 +32,7 @@ const projects = [
     name: "JARVIS",
     category: "Artificial Intelligence",
     description:
-      "Yapay zekâ destekli kişisel asistan. Sesli iletişim, akıllı komutlar ve masaüstü otomasyonu özellikleriyle geliştirildi.",
+      "A Python-based personal desktop assistant featuring voice interaction, natural-language commands, and desktop automation, designed to bring everyday tasks into a single voice-driven workflow.",
     year: "2026",
     status: "In Development",
     technologies: ["Python", "Artificial Intelligence", "Automation"],
@@ -81,7 +81,7 @@ const projects = [
   name: "Spotify Now Playing SVG",
   category: "Open Source / Web Development",
   description:
-    "Spotify'da dinlenen şarkıyı gerçek zamanlı gösteren, farklı tasarım ve tema seçeneklerine sahip dinamik SVG kart sistemi.",
+    "A dynamic SVG card system that displays the currently playing Spotify track in real time, with customizable layouts, visual styles, and theme options for profiles, READMEs, and personal websites.",
   year: "2026",
   status: "Live",
   technologies: ["TypeScript", "Preact", "Spotify API", "Vercel"],
@@ -96,7 +96,7 @@ const projects = [
     name: "Discord Profile",
     category: "Web Development",
     description:
-      "Lanyard API ile gerçek zamanlı Discord profilini, çevrimiçi durumunu, oyun aktivitelerini ve Spotify dinleme bilgilerini gösteren kişisel profil kartı.",
+      "A personal profile card powered by the Lanyard API, displaying live Discord presence, online status, game activity, and currently playing Spotify information in one compact interface.",
     year: "2026",
     status: "In Development",
     technologies: ["Next.js", "TypeScript", "React", "Lanyard API"],
