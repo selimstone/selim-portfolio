@@ -26,6 +26,23 @@ Ben Selim. Dijital deneyimler ve web uygulamaları geliştiriyor, yeni teknoloji
             </p>
 
           </div>
+
+          <div className="home-spotify-support-v4">
+            <iframe
+              src="https://spotify-now-playing-svg-phi.vercel.app/api/live?style=luxury&theme=dark"
+              title="Spotify Now Playing"
+              loading="lazy"
+            />
+            <a
+              href="https://github.com/sponsors/selimstone"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Support my open-source projects on GitHub Sponsors"
+            >
+              <span>SUPPORT OPEN SOURCE</span>
+              <strong>Become a sponsor ↗</strong>
+            </a>
+          </div>
         </div>
 
         <aside className="home-side-v4">
