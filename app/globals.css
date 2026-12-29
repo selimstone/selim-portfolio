@@ -1164,6 +1164,76 @@ button {
     0 0 8px rgba(30, 215, 96, 0.35);
 }
 
+
+.home-spotify-support {
+  width: 100%;
+  max-width: 310px;
+  margin-top: 22px;
+  padding-top: 17px;
+  border-top: 1px solid var(--border-color);
+}
+
+.home-spotify-label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--text-muted);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+.home-spotify-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+
+.home-spotify-row .spotify-now-playing-text {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.home-spotify-track {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.home-sponsor-link {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  color: var(--text-primary);
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: border-color 180ms ease, color 180ms ease, background 180ms ease;
+}
+
+.home-sponsor-link:hover {
+  border-color: #1ed760;
+  color: #1ed760;
+  background: rgba(30, 215, 96, 0.06);
+}
+
+@media (max-width: 680px) {
+  .home-spotify-row {
+    align-items: flex-start;
+  }
+
+  .home-sponsor-link {
+    margin-top: 2px;
+  }
+}
+
 /* ========================================
    LIGHT THEME ADJUSTMENTS
 ======================================== */
