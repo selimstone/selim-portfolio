@@ -127,6 +127,27 @@ const projects = [
     symbol: "M",
     visual: "meshsync",
   },
+  {
+    number: "08",
+    name: "SafeShare",
+    category: "Security / Developer Tools",
+    description:
+      "A self-hosted encrypted file-sharing starter. Files are encrypted in the browser with AES-GCM, uploaded as ciphertext in authenticated chunks, and decrypted on the recipient's device. Each installation uses its own Supabase project.",
+    year: "2026",
+    status: "In Development",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Web Crypto API",
+      "Supabase",
+      "PostgreSQL",
+      "Edge Functions",
+    ],
+    filters: ["Web"],
+    link: "https://github.com/selimstone/safeshare",
+    symbol: "S",
+    visual: "safeshare",
+  },
 ];
 
 const filters = ["All", "Web", "AI", "Open Source"];
