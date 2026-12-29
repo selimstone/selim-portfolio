@@ -2014,3 +2014,15 @@ html[data-theme="light"] .project-visual-v3 {
     padding: 12px 0 0;
   }
 }
+
+
+/* SafeShare project artwork */
+.project-artwork.safeshare {
+  --art-color: #b9f2d2;
+  --art-glow: rgba(111, 220, 166, 0.34);
+  --art-bg: #10231d;
+}
+.project-artwork.safeshare > span {
+  font-size: 160px;
+  letter-spacing: -12px;
+}
