@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import SiteHeader from "./components/SiteHeader";
+import SpotifyNowPlaying from "./components/SpotifyNowPlaying";
 
 export default function Home() {
   return (
@@ -66,6 +67,8 @@ Ben Selim. Dijital deneyimler ve web uygulamaları geliştiriyor, yeni teknoloji
               <span>Learn · Build · Improve</span>
             </div>
           </div>
+
+          <SpotifyNowPlaying />
         </aside>
       </section>
 
