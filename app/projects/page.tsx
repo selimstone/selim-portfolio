@@ -129,6 +129,27 @@ const projects = [
   },
   {
     number: "08",
+    name: "ProcMosaic",
+    category: "System Tools / Process & Network Inspection",
+    description:
+      "A read-only Go CLI for inspecting running processes, process trees, and TCP/UDP connections on Windows and Linux. Uses native Collector services with local IPC, and includes SHA-256 file hashing plus process and network snapshots.",
+    year: "2026",
+    status: "In Development",
+    technologies: [
+      "Go",
+      "Windows Service",
+      "systemd",
+      "Unix Sockets",
+      "Named Pipes",
+      "NETLINK_SOCK_DIAG",
+    ],
+    filters: ["Open Source"],
+    link: "https://github.com/selimstone/procmosaic",
+    symbol: "PM",
+    visual: "procmosaic",
+  },
+  {
+    number: "09",
     name: "SafeShare",
     category: "Security / Developer Tools",
     description:
