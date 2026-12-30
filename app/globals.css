@@ -2048,3 +2048,15 @@ html[data-theme="light"] .project-visual-v3 {
   font-size: 112px;
   letter-spacing: -9px;
 }
+
+/* ToolNest Kit project artwork */
+.project-artwork.toolnest {
+  --art-color: #d8c5ff;
+  --art-glow: rgba(167, 139, 250, 0.36);
+  --art-bg: #1a1730;
+}
+
+.project-artwork.toolnest > span {
+  font-size: 118px;
+  letter-spacing: -8px;
+}
