@@ -1204,24 +1204,33 @@ button {
 
 .home-sponsor-link {
   display: inline-flex;
-  flex-shrink: 0;
+  flex: 0 0 auto;
+  min-width: 104px;
+  min-height: 42px;
   align-items: center;
-  gap: 6px;
-  padding: 7px 10px;
-  border: 1px solid var(--border-color);
-  border-radius: 999px;
-  color: var(--text-primary);
-  font-size: 9px;
-  font-weight: 650;
-  letter-spacing: 1px;
+  justify-content: center;
+  padding: 0 20px;
+  border: 1px solid rgba(163, 230, 53, 0.5);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #b8f36a 0%, #a3e635 100%);
+  box-shadow: 0 8px 24px rgba(163, 230, 53, 0.13);
+  color: #10170b;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.02em;
   text-decoration: none;
-  transition: border-color 180ms ease, color 180ms ease, background 180ms ease;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
 }
 
 .home-sponsor-link:hover {
-  border-color: #1ed760;
-  color: #1ed760;
-  background: rgba(30, 215, 96, 0.06);
+  transform: translateY(-2px);
+  background: linear-gradient(145deg, #c9fa82 0%, #b0ed4b 100%);
+  box-shadow: 0 11px 28px rgba(163, 230, 53, 0.22);
+}
+
+.home-sponsor-link:focus-visible {
+  outline: 2px solid #a3e635;
+  outline-offset: 4px;
 }
 
 @media (max-width: 680px) {
