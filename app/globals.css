@@ -2026,3 +2026,16 @@ html[data-theme="light"] .project-visual-v3 {
   font-size: 160px;
   letter-spacing: -12px;
 }
+
+
+/* ProcMosaic project artwork */
+.project-artwork.procmosaic {
+  --art-color: #8bd8e6;
+  --art-glow: rgba(88, 205, 222, 0.34);
+  --art-bg: #10232a;
+}
+
+.project-artwork.procmosaic > span {
+  font-size: 112px;
+  letter-spacing: -9px;
+}
