@@ -10,7 +10,7 @@ const projects = [
     name: "DeployPilot",
     category: "Infrastructure / DevOps",
     description:
-      "A self-hosted deployment control plane connecting a React dashboard, Go API, PostgreSQL and lightweight Go Agents to build, run and health-check Docker deployments on machines you control.",
+      "A self-hosted deployment platform with a web control plane and lightweight Go agents. It orchestrates Docker-based deployments, build execution, and health checks on machines you control.",
     year: "2026",
     status: "Live",
     technologies: [
@@ -32,7 +32,7 @@ const projects = [
     name: "JARVIS",
     category: "Artificial Intelligence",
     description:
-      "A Python-based personal desktop assistant featuring voice interaction, natural-language commands, and desktop automation, designed to bring everyday tasks into a single voice-driven workflow.",
+      "A Python desktop assistant combining Turkish voice interaction, speech recognition, AI-backed natural-language commands, and desktop automation in a single workflow.",
     year: "2026",
     status: "In Development",
     technologies: ["Python", "Artificial Intelligence", "Automation"],
@@ -46,7 +46,7 @@ const projects = [
     name: "Aktaş İnşaat",
     category: "Web Development",
     description:
-      "İnşaat ve yapı malzemeleri işletmesi için geliştirilen modern web sitesi. Ürün yönetimi, kategori sistemi ve yönetim paneliyle gerçek bir işletme çözümü.",
+      "A production website for a construction and building-materials business, with product categories, content management, and a Supabase-backed administration workflow.",
     year: "2026",
     status: "Live",
     technologies: ["Next.js", "TypeScript", "Supabase"],
@@ -60,7 +60,7 @@ const projects = [
     name: "RepoLens",
     category: "Code Intelligence / Web Development",
     description:
-      "A GitHub repository intelligence platform that analyzes codebases and visualizes software architecture, dependencies, and code quality. Supports JavaScript, TypeScript, Python, Java, and Go.",
+      "A GitHub repository analysis platform that maps code structure, dependencies, and code health across JavaScript, TypeScript, Python, Java, and Go.",
     year: "2026",
     status: "Live",
     technologies: [
@@ -81,7 +81,7 @@ const projects = [
   name: "Spotify Now Playing SVG",
   category: "Open Source / Web Development",
   description:
-    "A dynamic SVG card system that displays the currently playing Spotify track in real time, with customizable layouts, visual styles, and theme options for profiles, READMEs, and personal websites.",
+    "An API-driven SVG and live-player toolkit that renders currently playing Spotify tracks in customizable themes and layouts for GitHub profiles, READMEs, and websites.",
   year: "2026",
   status: "Live",
   technologies: ["TypeScript", "Preact", "Spotify API", "Vercel"],
@@ -96,9 +96,9 @@ const projects = [
     name: "Discord Profile",
     category: "Web Development",
     description:
-      "A personal profile card powered by the Lanyard API, displaying live Discord presence, online status, game activity, and currently playing Spotify information in one compact interface.",
+      "A live Discord profile dashboard powered by Lanyard, bringing presence, online status, game activity, and Spotify playback into one compact real-time interface.",
     year: "2026",
-    status: "In Development",
+    status: "Live",
     technologies: ["Next.js", "TypeScript", "React", "Lanyard API"],
     filters: ["Web", "Open Source"],
     link: "https://discord-profile-tau.vercel.app/",
@@ -111,9 +111,9 @@ const projects = [
     name: "MeshSync",
     category: "Distributed Systems / Open Source",
     description:
-      "A Rust-based peer-to-peer synchronization engine built around authenticated QUIC connections, LAN peer discovery and SQLite-backed operation logs. Designed for reliable synchronization between devices.",
+      "A Rust peer-to-peer synchronization engine built on authenticated QUIC connections, LAN discovery, and SQLite-backed operation logs, with cross-device interoperability still under validation.",
     year: "2026",
-    status: "Maintained",
+    status: "In Development",
     technologies: [
       "Rust",
       "QUIC",
@@ -132,7 +132,7 @@ const projects = [
     name: "ProcMosaic",
     category: "System Tools / Process & Network Inspection",
     description:
-      "A read-only Go CLI for inspecting running processes, process trees, and TCP/UDP connections on Windows and Linux. Uses native Collector services with local IPC, and includes SHA-256 file hashing plus process and network snapshots.",
+      "A cross-platform Go CLI for read-only process, process-tree, and TCP/UDP connection inspection on Windows and Linux. Its native Collector services communicate over local IPC; additional tools provide SHA-256 hashing and process/network snapshots.",
     year: "2026",
     status: "In Development",
     technologies: [
@@ -153,7 +153,7 @@ const projects = [
     name: "SafeShare",
     category: "Security / Developer Tools",
     description:
-      "A self-hosted encrypted file-sharing starter. Files are encrypted in the browser with AES-GCM, uploaded as ciphertext in authenticated chunks, and decrypted on the recipient's device. Each installation uses its own Supabase project.",
+      "A self-hosted file-sharing platform that encrypts files in the browser with AES-GCM, uploads authenticated ciphertext chunks, and decrypts them on the recipient's device. Each installation uses its own Supabase project.",
     year: "2026",
     status: "In Development",
     technologies: [
