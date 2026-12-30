@@ -60,7 +60,7 @@ export default function SpotifyNowPlaying() {
   return (
     <section
       className="home-spotify-support"
-      aria-label="Spotify now playing and GitHub Sponsors"
+      aria-label="Spotify now playing and sponsorship"
     >
       <span className="home-spotify-label">SPOTIFY NOW PLAYING</span>
 
@@ -75,9 +75,9 @@ export default function SpotifyNowPlaying() {
           href="https://github.com/sponsors/selimstone"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Support my open-source work on GitHub Sponsors"
+          aria-label="Sponsor my open-source work on GitHub"
         >
-          SPONSOR <span aria-hidden="true">↗</span>
+          Sponsor
         </a>
       </div>
     </section>
