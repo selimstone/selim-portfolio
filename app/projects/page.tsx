@@ -169,9 +169,26 @@ const projects = [
     symbol: "S",
     visual: "safeshare",
   },
+  {
+    number: "10",
+    name: "ToolNest Kit",
+    category: "Developer Tools / npm Package",
+    description:
+      "A reusable developer toolkit distributed through the npm registry, with a companion container package listed on GitHub Packages.",
+    year: "2026",
+    status: "In Development",
+    technologies: ["npm", "Node.js", "GitHub Packages"],
+    filters: ["Packages"],
+    link: "https://www.npmjs.com/package/toolnest-kit",
+    githubLink: "https://github.com/-/selimstone/packages/container/package/toolnest-kit",
+    primaryLinkLabel: "NPM PACKAGE",
+    secondaryLinkLabel: "GITHUB PACKAGES",
+    symbol: "TN",
+    visual: "toolnest",
+  },
 ];
 
-const filters = ["All", "Web", "AI", "Open Source"];
+const filters = ["All", "Web", "AI", "Open Source", "Packages"];
 
 export default function ProjectsPage() {
   const [activeFilter, setActiveFilter] = useState("All");
@@ -325,9 +342,11 @@ export default function ProjectsPage() {
                     rel="noopener noreferrer"
                     className="project-open-link"
                   >
-                    {"githubLink" in project && project.githubLink
-  ? "LIVE DEMO"
-  : "EXPLORE PROJECT"}
+                    {"primaryLinkLabel" in project && project.primaryLinkLabel
+                      ? project.primaryLinkLabel
+                      : "githubLink" in project && project.githubLink
+                      ? "LIVE DEMO"
+                      : "EXPLORE PROJECT"}
                     <span>↗</span>
                   </a>
 
@@ -338,7 +357,9 @@ export default function ProjectsPage() {
                       rel="noopener noreferrer"
                       className="project-open-link"
                     >
-                      GITHUB <span>↗</span>
+                      {"secondaryLinkLabel" in project && project.secondaryLinkLabel
+                        ? project.secondaryLinkLabel
+                        : "GITHUB"} <span>↗</span>
                     </a>
                   )}
                 </div>
