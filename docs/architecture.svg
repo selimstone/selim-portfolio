@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">Selim Portfolio</title><desc id="desc">A Next.js App Router site composed from page routes, shared UI components and a small external Spotify status integration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111b2d"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#8da3c8" opacity=".12"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8fa4c8"/></marker>
+  </defs>
+  <rect width="1280" height="760" rx="24" fill="url(#bg)"/><rect width="1280" height="760" rx="24" fill="url(#dots)"/>
+  <text x="58" y="76" fill="#f5f7ff" font-size="30" font-weight="750">Selim Portfolio</text>
+  <text x="60" y="112" fill="#9eacc6" font-size="16">A Next.js App Router site composed from page routes, shared UI components and a small external Spotify status integration.</text>
+  <g><path d="M 410 425 C 522 425, 358 425, 470 425" fill="none" stroke="#7184a8" stroke-opacity=".82" stroke-width="2.4" marker-end="url(#arrow)"/><path d="M 810 425 C 922 425, 758 310, 870 310" fill="none" stroke="#7184a8" stroke-opacity=".82" stroke-width="2.4" marker-end="url(#arrow)"/><path d="M 1040 385 C 1040 452.2, 1040 407.8, 1040 475" fill="none" stroke="#7184a8" stroke-opacity=".82" stroke-width="2.4" marker-end="url(#arrow)"/><path d="M 870 550 C 750 550, 530 425, 410 425" fill="none" stroke="#7184a8" stroke-opacity=".82" stroke-width="2.4" marker-end="url(#arrow)"/><path d="M 870 550 C 758 550, 922 650, 810 650" fill="none" stroke="#7184a8" stroke-opacity=".82" stroke-width="2.4" marker-end="url(#arrow)"/></g><g><g>
+      <rect x="70" y="350" width="340" height="150" rx="18" fill="#151e30" stroke="#34425e" stroke-width="1.5"/>
+      <rect x="71" y="351" width="5" height="148" rx="2.5" fill="#6ee7b7"/>
+      <circle cx="99" cy="381" r="5" fill="#6ee7b7"/>
+      <text x="115" y="388" fill="#f4f7ff" font-size="19" font-weight="700">Visitor browser</text>
+      <text x="98" y="433" fill="#b7c3d9" font-size="15">Opens portfolio routes</text><text x="98" y="455" fill="#b7c3d9" font-size="15">Receives rendered page and assets</text>
+    </g><g>
+      <rect x="470" y="350" width="340" height="150" rx="18" fill="#151e30" stroke="#34425e" stroke-width="1.5"/>
+      <rect x="471" y="351" width="5" height="148" rx="2.5" fill="#7c9cff"/>
+      <circle cx="499" cy="381" r="5" fill="#7c9cff"/>
+      <text x="515" y="388" fill="#f4f7ff" font-size="19" font-weight="700">Next.js App Router</text>
+      <text x="498" y="433" fill="#b7c3d9" font-size="15">Root layout and global styles</text><text x="498" y="455" fill="#b7c3d9" font-size="15">Route composition and navigation</text>
+    </g><g>
+      <rect x="870" y="235" width="340" height="150" rx="18" fill="#151e30" stroke="#34425e" stroke-width="1.5"/>
+      <rect x="871" y="236" width="5" height="148" rx="2.5" fill="#c49bff"/>
+      <circle cx="899" cy="266" r="5" fill="#c49bff"/>
+      <text x="915" y="273" fill="#f4f7ff" font-size="19" font-weight="700">Page routes</text>
+      <text x="898" y="318" fill="#b7c3d9" font-size="15">Home: profile and introduction</text><text x="898" y="340" fill="#b7c3d9" font-size="15">Projects and About pages</text>
+    </g><g>
+      <rect x="870" y="475" width="340" height="150" rx="18" fill="#151e30" stroke="#34425e" stroke-width="1.5"/>
+      <rect x="871" y="476" width="5" height="148" rx="2.5" fill="#f5b86b"/>
+      <circle cx="899" cy="506" r="5" fill="#f5b86b"/>
+      <text x="915" y="513" fill="#f4f7ff" font-size="19" font-weight="700">Shared components</text>
+      <text x="898" y="558" fill="#b7c3d9" font-size="15">Site header and theme provider</text><text x="898" y="580" fill="#b7c3d9" font-size="15">Project content and Spotify widget</text>
+    </g><g>
+      <rect x="470" y="575" width="340" height="150" rx="18" fill="#151e30" stroke="#34425e" stroke-width="1.5"/>
+      <rect x="471" y="576" width="5" height="148" rx="2.5" fill="#42d3c5"/>
+      <circle cx="499" cy="606" r="5" fill="#42d3c5"/>
+      <text x="515" y="613" fill="#f4f7ff" font-size="19" font-weight="700">Spotify status API</text>
+      <text x="498" y="658" fill="#b7c3d9" font-size="15">External JSON endpoint</text><text x="498" y="680" fill="#b7c3d9" font-size="15">Polled by the client widget</text>
+    </g></g>
+  <path d="M 58 690 H 1222" stroke="#34425e" stroke-width="1"/>
+  <text x="60" y="720" fill="#8291ad" font-size="13">No portfolio database is shown: the inspected app is a Next.js frontend with an external Spotify status request.</text>
+  <text x="1220" y="720" fill="#8291ad" font-size="13" text-anchor="end">SELIMSTONE / ARCHITECTURE</text>
+</svg>
