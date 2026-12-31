@@ -10,16 +10,6 @@ A personal portfolio website showcasing my projects, development journey and tec
   </a>
 </p>
 
-## Architecture
-
-<p align="center">
-  <img src="docs/architecture.svg" alt="Selim Portfolio architecture diagram" width="100%" />
-</p>
-
-[View the architecture diagram](docs/architecture.svg).
-
-The site uses the Next.js App Router, shared page components and a client-side Spotify status widget that reads the separate Now Playing JSON endpoint.
-
 ## 🌐 Live Website
 
 https://selimstone.vercel.app
