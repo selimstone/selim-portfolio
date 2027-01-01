@@ -213,10 +213,100 @@ export default function ProjectsPage() {
       : projects.filter((project) =>
           project.filters.includes(activeFilter)
         );
-  const visibleYears = [...new Set(visibleProjects.map((project) => project.year))].sort(
-    (a, b) => Number(b) - Number(a)
-  );
 
+
+  const renderProjectCard = (project: (typeof projects)[number]) => (
+            <article
+              key={project.number}
+              className={`project-card-v3 ${project.visual}`}
+            >
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-visual-v3"
+                aria-label={`${project.name} projesini aç`}
+              >
+                <div className="project-visual-top">
+                  <span>PROJECT / {project.number}</span>
+                  <span>↗</span>
+                </div>
+
+                <div className={`project-artwork ${project.visual}`}>
+                  <span>{project.symbol}</span>
+                </div>
+
+                <div className="project-visual-bottom">
+                  <span>{project.category}</span>
+                  <span>{project.year}</span>
+                </div>
+              </a>
+
+              <div className="project-details-v3">
+                <div className="project-title-row">
+                  <div>
+                    <span className="project-number-v3">
+                      {project.number} / {String(projects.length).padStart(2, "0")}
+                    </span>
+                    <h3>{project.name}</h3>
+                  </div>
+
+                  <span
+                    className={`project-status-v3 ${
+                      project.status === "Live"
+                        ? "live"
+                        : project.status === "Maintained"
+                        ? "maintained"
+                        : project.status === "Ready"
+                        ? "ready"
+                        : "development"
+                    }`}
+                  >
+                    <i />
+                    {project.status}
+                  </span>
+                </div>
+
+                <p>{project.description}</p>
+
+                <div className="project-technologies-v3">
+                  {project.technologies.map((technology) => (
+                    <span key={technology}>{technology}</span>
+                  ))}
+                </div>
+
+                <div className="flex flex-wrap items-center gap-4">
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-open-link"
+                  >
+                    {"primaryLinkLabel" in project && project.primaryLinkLabel
+                      ? project.primaryLinkLabel
+                      : "githubLink" in project && project.githubLink
+                      ? "LIVE DEMO"
+                      : "EXPLORE PROJECT"}
+                    <span>↗</span>
+                  </a>
+
+                  {"githubLink" in project && project.githubLink && (
+                    <a
+                      href={project.githubLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="project-open-link"
+                    >
+                      {"secondaryLinkLabel" in project && project.secondaryLinkLabel
+                        ? project.secondaryLinkLabel
+                        : "GITHUB"} <span>↗</span>
+                    </a>
+                  )}
+                </div>
+              </div>
+            </article>
+
+  );
 
   return (
     <main className="portfolio projects-redesign">
@@ -295,87 +385,39 @@ export default function ProjectsPage() {
         </div>
 
         <div className="projects-timeline-v3">
-          {visibleYears.map((year) => {
-            const yearProjects = visibleProjects.filter((project) => project.year === year);
+          <section className="projects-year-section">
+            <div className="projects-year-heading">
+              <div>
+                <span className="projects-year-kicker">CURRENT YEAR</span>
+                <h3>2027<span>.</span></h3>
+              </div>
+              <span className="projects-year-count">
+                {String(visibleProjects.filter((project) => project.year === "2027").length).padStart(2, "0")} PROJECTS
+              </span>
+            </div>
+            <div className="projects-grid-v3">
+              {visibleProjects
+                .filter((project) => project.year === "2027")
+                .map(renderProjectCard)}
+            </div>
+          </section>
 
-            return (
-              <section className="projects-year-section" key={year}>
-                <div className="projects-year-heading">
-                  <div>
-                    <span className="projects-year-kicker">
-                      {year === "2027" ? "CURRENT YEAR" : "PREVIOUS YEAR"}
-                    </span>
-                    <h3>{year}<span>.</span></h3>
-                  </div>
-                  <span className="projects-year-count">
-                    {String(yearProjects.length).padStart(2, "0")} PROJECTS
-                  </span>
-                </div>
-
-                <div className="projects-grid-v3">
-                  {yearProjects.map((project) => (
-            <article
-              key={project.number}
-              className={`project-card-v3 ${project.visual}`}
-            >
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="project-visual-v3"
-                aria-label={`${project.name} projesini aç`}
-              >
-                <div className="project-visual-top">
-                  <span>PROJECT / {project.number}</span>
-                  <span>↗</span>
-                </div>
-
-                <div className={`project-artwork ${project.visual}`}>
-                  <span>{project.symbol}</span>
-                </div>
-
-                <div className="project-visual-bottom">
-                  <span>{project.category}</span>
-                  <span>{project.year}</span>
-                </div>
-              </a>
-
-              <div className="project-details-v3">
-                <div className="project-title-row">
-                  <div>
-                    <span className="project-number-v3">
-                      {project.number} / {String(projects.length).padStart(2, "0")}
-                    </span>
-                    <h3>{project.name}</h3>
-                  </div>
-
-                  <span
-                    className={`project-status-v3 ${
-                      project.status === "Live"
-                        ? "live"
-                        : project.status === "Maintained"
-                        ? "maintained"
-                        : project.status === "Ready"
-                        ? "ready"
-                        : "development"
-                    }`}
-                  >
-                    <i />
-                    {project.status}
-                  </span>
-                </div>
-
-                <p>{project.description}</p>
-
-                <div className="project-technologies-v3">
-                  {project.technologies.map((technology) => (
-                    <span key={technology}>{technology}</span>
-        
-                  ))}
-                </div>
-              </section>
-            );
-          })}
+          <section className="projects-year-section">
+            <div className="projects-year-heading">
+              <div>
+                <span className="projects-year-kicker">PREVIOUS YEAR</span>
+                <h3>2026<span>.</span></h3>
+              </div>
+              <span className="projects-year-count">
+                {String(visibleProjects.filter((project) => project.year === "2026").length).padStart(2, "0")} PROJECTS
+              </span>
+            </div>
+            <div className="projects-grid-v3">
+              {visibleProjects
+                .filter((project) => project.year === "2026")
+                .map(renderProjectCard)}
+            </div>
+          </section>
         </div>
       </section>
 
