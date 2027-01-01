@@ -186,6 +186,20 @@ const projects = [
     symbol: "TN",
     visual: "toolnest",
   },
+  {
+    number: "11",
+    name: "HushSift",
+    category: "Security / Developer Tools",
+    description:
+      "A local-first Python CLI that scans project files and Git history for credential-like values, with a Rich terminal interface and JSON, HTML, and SARIF reports.",
+    year: "2027",
+    status: "Ready",
+    technologies: ["Python", "Typer", "Rich", "Git", "pytest"],
+    filters: ["Open Source"],
+    link: "https://github.com/selimstone/hushsift",
+    symbol: "HS",
+    visual: "hushsift",
+  },
 ];
 
 const filters = ["All", "Web", "AI", "Open Source", "Packages"];
@@ -199,6 +213,9 @@ export default function ProjectsPage() {
       : projects.filter((project) =>
           project.filters.includes(activeFilter)
         );
+  const visibleYears = [...new Set(visibleProjects.map((project) => project.year))].sort(
+    (a, b) => Number(b) - Number(a)
+  );
 
   return (
     <main className="portfolio projects-redesign">
@@ -209,7 +226,7 @@ export default function ProjectsPage() {
 
       <section className="projects-hero-v3">
         <div className="projects-hero-topline">
-          <span>PORTFOLIO / 2026</span>
+          <span>PORTFOLIO / 2027</span>
         </div>
 
         <div className="projects-hero-main">
@@ -238,7 +255,7 @@ export default function ProjectsPage() {
                 <span>PROJECTS</span>
               </div>
               <div>
-                <strong>2026</strong>
+                <strong>2027</strong>
                 <span>ACTIVE YEAR</span>
               </div>
             </div>
@@ -276,8 +293,26 @@ export default function ProjectsPage() {
           ))}
         </div>
 
-        <div className="projects-grid-v3">
-          {visibleProjects.map((project) => (
+        <div className="projects-timeline-v3">
+          {visibleYears.map((year) => {
+            const yearProjects = visibleProjects.filter((project) => project.year === year);
+
+            return (
+              <section className="projects-year-section" key={year}>
+                <div className="projects-year-heading">
+                  <div>
+                    <span className="projects-year-kicker">
+                      {year === "2027" ? "CURRENT YEAR" : "PREVIOUS YEAR"}
+                    </span>
+                    <h3>{year}<span>.</span></h3>
+                  </div>
+                  <span className="projects-year-count">
+                    {String(yearProjects.length).padStart(2, "0")} PROJECTS
+                  </span>
+                </div>
+
+                <div className="projects-grid-v3">
+                  {yearProjects.map((project) => (
             <article
               key={project.number}
               className={`project-card-v3 ${project.visual}`}
@@ -319,6 +354,8 @@ export default function ProjectsPage() {
                         ? "live"
                         : project.status === "Maintained"
                         ? "maintained"
+                        : project.status === "Ready"
+                        ? "ready"
                         : "development"
                     }`}
                   >
@@ -332,40 +369,12 @@ export default function ProjectsPage() {
                 <div className="project-technologies-v3">
                   {project.technologies.map((technology) => (
                     <span key={technology}>{technology}</span>
+        
                   ))}
                 </div>
-
-                <div className="flex flex-wrap items-center gap-4">
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="project-open-link"
-                  >
-                    {"primaryLinkLabel" in project && project.primaryLinkLabel
-                      ? project.primaryLinkLabel
-                      : "githubLink" in project && project.githubLink
-                      ? "LIVE DEMO"
-                      : "EXPLORE PROJECT"}
-                    <span>↗</span>
-                  </a>
-
-                  {"githubLink" in project && project.githubLink && (
-                    <a
-                      href={project.githubLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-open-link"
-                    >
-                      {"secondaryLinkLabel" in project && project.secondaryLinkLabel
-                        ? project.secondaryLinkLabel
-                        : "GITHUB"} <span>↗</span>
-                    </a>
-                  )}
-                </div>
-              </div>
-            </article>
-          ))}
+              </section>
+            );
+          })}
         </div>
       </section>
 
@@ -374,7 +383,7 @@ export default function ProjectsPage() {
           SELIM<span>.</span>
         </Link>
 
-        <span>© 2026 ALL RIGHTS RESERVED</span>
+        <span>© 2027 ALL RIGHTS RESERVED</span>
 
         <div>
           <a

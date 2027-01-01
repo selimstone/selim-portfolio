@@ -2060,3 +2060,74 @@ html[data-theme="light"] .project-visual-v3 {
   font-size: 118px;
   letter-spacing: -8px;
 }
+
+
+/* ========================================
+   PROJECT YEAR GROUPS — 2027 / 2026
+======================================== */
+
+.projects-year-section + .projects-year-section {
+  margin-top: 88px;
+}
+
+.projects-year-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.projects-year-kicker {
+  color: var(--text-muted);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.projects-year-heading h3 {
+  margin: 8px 0 0;
+  color: var(--text-main);
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 700;
+  letter-spacing: -3px;
+  line-height: 1;
+}
+
+.projects-year-heading h3 span {
+  color: #a3e635;
+}
+
+.projects-year-count {
+  padding-bottom: 5px;
+  color: var(--text-muted);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+}
+
+.project-artwork.hushsift {
+  --art-color: #8de3d1;
+  --art-glow: rgba(74, 222, 192, 0.32);
+  --art-bg: #102321;
+}
+
+.project-status-v3.ready i {
+  background: #a3e635;
+  box-shadow: 0 0 8px rgba(163, 230, 53, 0.5);
+}
+
+@media (max-width: 650px) {
+  .projects-year-section + .projects-year-section {
+    margin-top: 64px;
+  }
+
+  .projects-year-heading {
+    margin-bottom: 22px;
+  }
+
+  .projects-year-heading h3 {
+    font-size: 42px;
+  }
+}
