@@ -217,6 +217,7 @@ export default function ProjectsPage() {
     (a, b) => Number(b) - Number(a)
   );
 
+
   return (
     <main className="portfolio projects-redesign">
       <div className="background-grid" />
